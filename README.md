@@ -31,10 +31,10 @@ There is a set of tools in [`/bin`](./bin/) to facilitate the conversion. ATM, a
 
 ### Changelog
 
-## 2.3.0
+## 2.2.2
 
-*Released, December, 2026*
-[Beacon-v2.3.0](https://github.com/ga4gh/beacon/tree/405c416904e7ee76745f8dc6c2c673c2ab446d7f)
+*Released, November, 30, 2026*
+[Beacon-v2.2.2](https://github.com/ga4gh/beacon/tree/405c416904e7ee76745f8dc6c2c673c2ab446d7f)
 
 * Transfer to new GitHub repository
 * Update of paths
