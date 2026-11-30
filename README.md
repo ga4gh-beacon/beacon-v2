@@ -31,6 +31,13 @@ There is a set of tools in [`/bin`](./bin/) to facilitate the conversion. ATM, a
 
 ### Changelog
 
+## 2.3.0
+
+*Released, November, 30, 2026*
+[Beacon-v2.3.0](https://github.com/ga4gh/beacon/tree/52c50a2b305bf19b8afc3eecc20a853c0014cf36)
+
+* Adding the VRS v2 option to the variant schema
+
 ## 2.2.2
 
 *Released, November, 30, 2026*
