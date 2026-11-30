@@ -1,6 +1,6 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Genomic Variation
-$comment: 'version: ga4gh-beacon-variant-v2.1.0'
+$comment: 'version: ga4gh-beacon-variant-v2.2.0'
 description: >-
   Schema for a genomic variant entry.
 type: object
