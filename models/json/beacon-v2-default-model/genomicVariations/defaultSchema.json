@@ -1,5 +1,5 @@
 {
-    "$comment": "version: ga4gh-beacon-variant-v2.1.0",
+    "$comment": "version: ga4gh-beacon-variant-v2.2.0",
     "$defs": {
         "CaseLevelVariant": {
             "description": "",
